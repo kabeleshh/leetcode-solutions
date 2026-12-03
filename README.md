@@ -32,6 +32,7 @@
 | [0626-exchange-seats](https://github.com/kabeleshh/leetcode-solutions/tree/main/0626-exchange-seats/) | Medium |
 | [0627-swap-sex-of-employees](https://github.com/kabeleshh/leetcode-solutions/tree/main/0627-swap-sex-of-employees/) | Easy |
 | [1045-customers-who-bought-all-products](https://github.com/kabeleshh/leetcode-solutions/tree/main/1045-customers-who-bought-all-products/) | Medium |
+| [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/kabeleshh/leetcode-solutions/tree/main/1050-actors-and-directors-who-cooperated-at-least-three-times/) | Easy |
 | [1070-product-sales-analysis-iii](https://github.com/kabeleshh/leetcode-solutions/tree/main/1070-product-sales-analysis-iii/) | Medium |
 | [1075-project-employees-i](https://github.com/kabeleshh/leetcode-solutions/tree/main/1075-project-employees-i/) | Easy |
 | [1084-sales-analysis-iii](https://github.com/kabeleshh/leetcode-solutions/tree/main/1084-sales-analysis-iii/) | Easy |
