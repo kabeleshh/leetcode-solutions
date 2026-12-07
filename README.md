@@ -97,6 +97,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0058-length-of-last-word](https://github.com/kabeleshh/leetcode-solutions/tree/main/0058-length-of-last-word/) | Easy |
+| [1108-defanging-an-ip-address](https://github.com/kabeleshh/leetcode-solutions/tree/main/1108-defanging-an-ip-address/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
