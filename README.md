@@ -86,6 +86,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/kabeleshh/leetcode-solutions/tree/main/0009-palindrome-number/) | Easy |
+| [1323-maximum-69-number](https://github.com/kabeleshh/leetcode-solutions/tree/main/1323-maximum-69-number/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -104,4 +105,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/kabeleshh/leetcode-solutions/tree/main/0035-search-insert-position/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1323-maximum-69-number](https://github.com/kabeleshh/leetcode-solutions/tree/main/1323-maximum-69-number/) | Easy |
 <!---LeetCode Topics End-->
