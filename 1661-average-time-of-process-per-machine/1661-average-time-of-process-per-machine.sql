@@ -1,4 +1,3 @@
-with a as (select a.machine_id, a.process_id, max(a.timestamp) - min(a.timestamp) as s from Activity a group by a.machine_id,a.process_id)
-
-select machine_id, round((sum(s)::numeric/count(*)),3) as processing_time from a
+select machine_id, round(avg(proc::numeric),3) as processing_time from (select machine_id, max(timestamp) - min(timestamp) as proc from Activity
+group by machine_id, process_id)
 group by machine_id;
