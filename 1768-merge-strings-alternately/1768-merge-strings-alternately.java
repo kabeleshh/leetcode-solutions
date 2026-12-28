@@ -1,14 +1,14 @@
 class Solution {
     public String mergeAlternately(String word1, String word2) {
-        String ans = "";
+        StringBuilder str = new StringBuilder();
         for(int i=0;i<Math.max(word1.length(),word2.length());i++){
             if(i<word1.length()){
-                ans+=word1.charAt(i);
+                str.append(word1.charAt(i));
             }
             if(i<word2.length()){
-                ans+=word2.charAt(i);
+                str.append(word2.charAt(i));
             }
         }
-        return ans;
+        return str.toString();
     }
 }
