@@ -101,6 +101,7 @@
 | ------- | ------- |
 | [0058-length-of-last-word](https://github.com/kabeleshh/leetcode-solutions/tree/main/0058-length-of-last-word/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/kabeleshh/leetcode-solutions/tree/main/1108-defanging-an-ip-address/) | Easy |
+| [1768-merge-strings-alternately](https://github.com/kabeleshh/leetcode-solutions/tree/main/1768-merge-strings-alternately/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -109,4 +110,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1323-maximum-69-number](https://github.com/kabeleshh/leetcode-solutions/tree/main/1323-maximum-69-number/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1768-merge-strings-alternately](https://github.com/kabeleshh/leetcode-solutions/tree/main/1768-merge-strings-alternately/) | Easy |
 <!---LeetCode Topics End-->
