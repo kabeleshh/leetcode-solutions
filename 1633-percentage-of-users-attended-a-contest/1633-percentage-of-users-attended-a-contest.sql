@@ -1,3 +1,3 @@
-select contest_id, round(count(distinct user_id)::numeric/(select count(distinct user_id) from Users)*100,2) as percentage from Register
+select contest_id, round(count(*)*100.0/(select count(*) from Users),2) as percentage from Register
 group by contest_id
 order by percentage desc, contest_id asc;
